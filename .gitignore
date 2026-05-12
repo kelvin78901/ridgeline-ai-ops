@@ -1,0 +1,50 @@
+# Secrets — NEVER commit these
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated data — kept out so the repo stays small.
+# Reproducible via the precompute commands in README.
+data/telco_churn.csv
+data/goemotions.tsv
+data/goemotions_labels.txt
+data/channel_manifest.json
+model/*.pkl
+model/*.parquet
+model/shap_values.json
+results/
+
+# Streamlit ephemeral
+.streamlit/cache/
+
+# Stray scaffold dir from initial setup
+{.claude/
+
+# Local Claude Code state — not part of the project
+.claude/scheduled_tasks.lock
+
+# Misc
+*.log
